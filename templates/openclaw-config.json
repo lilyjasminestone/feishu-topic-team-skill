@@ -1,0 +1,118 @@
+{
+  "agents": {
+    "list": [
+      {
+        "id": "project-manager",
+        "name": "项目主管",
+        "workspace": "/workspace/projects/my-project/workspace-agents/project-manager"
+      },
+      {
+        "id": "team-a",
+        "name": "执行组A",
+        "workspace": "/workspace/projects/my-project/workspace-agents/team-a"
+      },
+      {
+        "id": "team-b",
+        "name": "执行组B",
+        "workspace": "/workspace/projects/my-project/workspace-agents/team-b"
+      },
+      {
+        "id": "quality-checker",
+        "name": "质量审核",
+        "workspace": "/workspace/projects/my-project/workspace-agents/quality-checker"
+      }
+    ]
+  },
+  "tools": {
+    "agentToAgent": {
+      "enabled": true,
+      "allow": [
+        "project-manager",
+        "team-a",
+        "team-b",
+        "quality-checker"
+      ]
+    }
+  },
+  "bindings": [
+    {
+      "agentId": "project-manager",
+      "match": {
+        "channel": "feishu",
+        "accountId": "project-manager"
+      }
+    },
+    {
+      "agentId": "team-a",
+      "match": {
+        "channel": "feishu",
+        "accountId": "team-a"
+      }
+    },
+    {
+      "agentId": "team-b",
+      "match": {
+        "channel": "feishu",
+        "accountId": "team-b"
+      }
+    },
+    {
+      "agentId": "quality-checker",
+      "match": {
+        "channel": "feishu",
+        "accountId": "quality-checker"
+      }
+    }
+  ],
+  "channels": {
+    "feishu": {
+      "enabled": true,
+      "requireMention": true,
+      "accounts": {
+        "project-manager": {
+          "appId": "YOUR_MANAGER_APP_ID",
+          "appSecret": "YOUR_MANAGER_APP_SECRET",
+          "enabled": true,
+          "requireMention": true,
+          "groupPolicy": "open",
+          "webhookPath": "/webhook/feishu/project-manager",
+          "connectionMode": "websocket"
+        },
+        "team-a": {
+          "appId": "YOUR_TEAM_A_APP_ID",
+          "appSecret": "YOUR_TEAM_A_APP_SECRET",
+          "enabled": true,
+          "requireMention": true,
+          "groupPolicy": "open",
+          "webhookPath": "/webhook/feishu/team-a",
+          "connectionMode": "websocket"
+        },
+        "team-b": {
+          "appId": "YOUR_TEAM_B_APP_ID",
+          "appSecret": "YOUR_TEAM_B_APP_SECRET",
+          "enabled": true,
+          "requireMention": true,
+          "groupPolicy": "open",
+          "webhookPath": "/webhook/feishu/team-b",
+          "connectionMode": "websocket"
+        },
+        "quality-checker": {
+          "appId": "YOUR_QUALITY_APP_ID",
+          "appSecret": "YOUR_QUALITY_APP_SECRET",
+          "enabled": true,
+          "requireMention": true,
+          "groupPolicy": "open",
+          "webhookPath": "/webhook/feishu/quality-checker",
+          "connectionMode": "websocket"
+        }
+      },
+      "groups": {
+        "YOUR_CHAT_ID": {
+          "requireMention": true,
+          "groupPolicy": "open",
+          "enabled": true
+        }
+      }
+    }
+  }
+}

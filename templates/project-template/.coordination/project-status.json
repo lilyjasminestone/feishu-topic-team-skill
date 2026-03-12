@@ -1,0 +1,26 @@
+{
+  "projectName": "{{PROJECT_NAME}}",
+  "projectId": "{{PROJECT_ID}}",
+  "startDate": "{{START_DATE}}",
+  "targetDate": "{{TARGET_DATE}}",
+  "overallProgress": 0,
+  "lastUpdate": "{{CURRENT_TIMESTAMP}}",
+  "tasks": [
+    {
+      "id": "task-001",
+      "name": "{{TASK_A_NAME}}",
+      "assignee": "team-a",
+      "status": "assigned",
+      "progress": 0,
+      "deadline": "{{TASK_A_DEADLINE}}"
+    },
+    {
+      "id": "task-002",
+      "name": "{{TASK_B_NAME}}",
+      "assignee": "team-b",
+      "status": "assigned",
+      "progress": 0,
+      "deadline": "{{TASK_B_DEADLINE}}"
+    }
+  ]
+}
