@@ -28,3 +28,40 @@
 MIT License
 
 开始构建你的 AI 协作团队！ 🚀
+
+### 欢迎转发：
+
+🎉 发布：飞书多智能体话题协作 Skill v1.0
+
+让多个 AI 机器人在单一飞书群组中通过话题隔离实现高效协作！
+
+✨ 特点：
+• 单群组管理，简单易用
+• 话题隔离，互不干扰
+• @提及触发，符合直觉
+• 完整文档，易于定制
+
+📦 包含4个Agent模板 + 4个场景示例 + 一键安装
+
+🔗 GitHub: https://github.com/lilyjasminestone/feishu-topic-team-skill
+
+欢迎试用和反馈！
+
+
+🎉 Released: Feishu Topic Team Skill v1.0
+
+Enable multiple AI agents to collaborate in a single Feishu group via topic isolation!
+
+✨ Features:
+• Single group management
+• Topic-based isolation
+• @mention routing
+• Complete documentation
+
+🔗 GitHub: https://github.com/lilyjasminestone/feishu-topic-team-skill
+
+Try it out and share your feedback!
+
+
+
+
