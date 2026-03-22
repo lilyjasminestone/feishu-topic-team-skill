@@ -1,0 +1,46 @@
+{
+  "_comment": "飞书话题团队模式 - 项目信息配置模板",
+  "project_name": "【在此填写项目名称，如：数控专业人才培养方案】",
+  "scenario": "【选择场景编号 1-8】",
+  "scenario_name": "【场景名称，如：人才培养方案制定】",
+  "scenario_type": "【类型一/类型二】",
+  "deadline": "2026-04-30",
+  "topics": [
+    {
+      "name": "话题1名称",
+      "role": "角色定义",
+      "bot_name": "飞书机器人名称",
+      "responsibilities": ["职责1", "职责2", "职责3"]
+    },
+    {
+      "name": "话题2名称",
+      "role": "角色定义",
+      "bot_name": "飞书机器人名称",
+      "responsibilities": ["职责1", "职责2"]
+    },
+    {
+      "name": "话题3名称",
+      "role": "角色定义",
+      "bot_name": "飞书机器人名称",
+      "responsibilities": ["职责1", "职责2"]
+    },
+    {
+      "name": "汇总",
+      "role": "方案汇总专家",
+      "bot_name": "汇总机器人",
+      "responsibilities": ["收集各方意见", "分类整理", "输出统一成果"]
+    }
+  ],
+  "feishu_config": {
+    "chat_id": "【群组Chat ID，如：oc_xxxxxx】",
+    "apps": [
+      {
+        "name": "应用1名称",
+        "app_id": "cli_xxxxxx",
+        "app_secret": "【App Secret】",
+        "topic": "对应话题名称"
+      }
+    ]
+  },
+  "_setup_guide": "发送触发词 '话题团队' 可启动交互式配置向导自动生成此配置"
+}

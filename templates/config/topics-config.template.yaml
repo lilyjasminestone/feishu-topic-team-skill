@@ -1,0 +1,199 @@
+# 飞书话题团队模式 - 话题配置模板
+# 根据8种预设场景选择对应的话题配置
+
+# ==================== 类型一：利益不同方视角 ====================
+
+# 场景1：人才培养方案制定（6个话题）
+scenario_1:
+  name: "人才培养方案制定"
+  type: "利益不同方视角"
+  topics:
+    - id: topic_enterprise
+      name: "企业视角"
+      role: "企业人力资源负责人"
+      trigger: "@企业视角"
+      responsibilities:
+        - "提出岗位核心技能要求"
+        - "建议实习安排、企业项目参与"
+        - "反馈毕业生在企业中的实际表现"
+    
+    - id: topic_industry
+      name: "行业专家视角"
+      role: "行业协会专家"
+      trigger: "@行业专家"
+      responsibilities:
+        - "分析行业发展趋势、前沿技术方向"
+        - "解读行业职业技能标准"
+        - "预测未来3-5年人才需求变化"
+    
+    - id: topic_school
+      name: "学校视角"
+      role: "学校管理者"
+      trigger: "@学校视角"
+      responsibilities:
+        - "分析学校现有专业基础、师资力量"
+        - "评估实训条件、设备配置"
+        - "协调资源配置、课时安排"
+    
+    - id: topic_teacher
+      name: "教师视角"
+      role: "一线专业教师"
+      trigger: "@教师视角"
+      responsibilities:
+        - "提出课程体系优化建议"
+        - "分析教学方法改进方向"
+        - "设计评价方式优化方案"
+    
+    - id: topic_student
+      name: "学生视角"
+      role: "学生代表"
+      trigger: "@学生视角"
+      responsibilities:
+        - "反馈课程难度、学习压力"
+        - "提出实践环节的改进建议"
+        - "反馈学习痛点、就业期望"
+    
+    - id: topic_summary
+      name: "方案汇总"
+      role: "方案汇总专家"
+      trigger: "@汇总"
+      responsibilities:
+        - "收集五个视角的意见"
+        - "筛选有效意见，识别冲突点"
+        - "在各方利益间寻求平衡"
+        - "输出完整的人才培养方案"
+
+# 场景2：校企合作单位考察评估（5个话题）
+scenario_2:
+  name: "校企合作单位考察评估"
+  type: "利益不同方视角"
+  topics:
+    - id: topic_enterprise
+      name: "企业视角"
+      role: "企业代表"
+      trigger: "@企业视角"
+    - id: topic_school
+      name: "学校视角"
+      role: "学校管理者"
+      trigger: "@学校视角"
+    - id: topic_student
+      name: "学生视角"
+      role: "学生代表"
+      trigger: "@学生视角"
+    - id: topic_potential
+      name: "发展潜力"
+      role: "发展潜力评估师"
+      trigger: "@发展潜力"
+    - id: topic_summary
+      name: "评估汇总"
+      role: "评估汇总专家"
+      trigger: "@汇总"
+
+# ==================== 类型二：多个评价标准角度 ====================
+
+# 场景5：课题/项目评审（6个话题）
+scenario_5:
+  name: "课题/项目评审"
+  type: "多个评价标准角度"
+  topics:
+    - id: topic_innovation
+      name: "创新性评审"
+      role: "创新性评估师"
+      trigger: "@创新性"
+      responsibilities:
+        - "评估研究问题创新性"
+        - "评估研究方法创新"
+        - "评估成果创新程度"
+    
+    - id: topic_feasibility
+      name: "可行性评审"
+      role: "可行性评估师"
+      trigger: "@可行性"
+      responsibilities:
+        - "评估研究基础"
+        - "评估技术路线可行性"
+        - "评估时间安排合理性"
+    
+    - id: topic_budget
+      name: "预算合理性"
+      role: "预算评估师"
+      trigger: "@预算"
+      responsibilities:
+        - "评估经费预算合理性"
+        - "评估是否符合财务规定"
+    
+    - id: topic_academic
+      name: "学术规范性"
+      role: "学术规范评估师"
+      trigger: "@学术规范"
+      responsibilities:
+        - "评估文献综述完整性"
+        - "评估研究设计规范性"
+        - "评估格式规范"
+    
+    - id: topic_industry
+      name: "产业应用"
+      role: "产业应用评估师"
+      trigger: "@产业应用"
+      responsibilities:
+        - "评估成果转化潜力"
+        - "评估实际应用价值"
+        - "评估市场前景"
+    
+    - id: topic_summary
+      name: "评审汇总"
+      role: "评审报告撰写"
+      trigger: "@汇总"
+      responsibilities:
+        - "整合五维度评审意见"
+        - "输出综合评审报告"
+
+# 场景7：在线开放课程评审（8个话题）
+scenario_7:
+  name: "在线开放课程评审"
+  type: "多个评价标准角度"
+  topics:
+    - id: topic_team
+      name: "教师团队"
+      role: "团队评估师"
+      trigger: "@教师团队"
+    - id: topic_design
+      name: "课程设计"
+      role: "课程设计评估师"
+      trigger: "@课程设计"
+    - id: topic_construction
+      name: "课程建设"
+      role: "课程建设评估师"
+      trigger: "@课程建设"
+    - id: topic_implementation
+      name: "课程实施"
+      role: "课程实施评估师"
+      trigger: "@课程实施"
+    - id: topic_effect
+      name: "应用效果"
+      role: "应用效果评估师"
+      trigger: "@应用效果"
+    - id: topic_innovation
+      name: "课程创新"
+      role: "课程创新评估师"
+      trigger: "@课程创新"
+    - id: topic_compliance
+      name: "否定性指标"
+      role: "合规性审查员"
+      trigger: "@否定性指标"
+    - id: topic_summary
+      name: "评审汇总"
+      role: "评审报告撰写"
+      trigger: "@汇总"
+
+# 通用汇总智能体配置
+topic_summary_common:
+  name: "方案汇总"
+  role: "方案汇总专家"
+  trigger: "@汇总"
+  responsibilities:
+    - "收集各话题的意见和分析"
+    - "分类整理、去重归纳"
+    - "识别冲突点和风险"
+    - "输出统一成果/报告"
+    - "提出平衡各方需求的建议"
